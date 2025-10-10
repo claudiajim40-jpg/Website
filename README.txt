@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/username/reponame/main/logo.png" alt="Project Logo" width="200"/>
+  <img src="smmlogo.jpg" alt="Project Logo" width="200"/>
 </p>
 # Sweet Mango Market – Static Website (Deploy to Vercel)
 
